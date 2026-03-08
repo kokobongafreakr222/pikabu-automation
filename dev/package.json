@@ -1,0 +1,11 @@
+{
+  "name": "pikabu-automation",
+  "version": "1.0.0",
+  "description": "Pikabu automation scripts",
+  "scripts": {
+    "test": "echo \"No tests\""
+  },
+  "devDependencies": {
+    "knip": "^5.0.0"
+  }
+}
